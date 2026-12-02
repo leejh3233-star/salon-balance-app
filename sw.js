@@ -1,9 +1,9 @@
 // The build injects an exact list of public files and a digest of their contents.
 const scope = self.registration.scope
 const prefix = 'salon-balance-shell:' + encodeURIComponent(scope) + ':'
-const activeCache = prefix + "80a0a2d5434f559143a3c0dc"
+const activeCache = prefix + "e32d5b1829aae571f4c05068"
 const inScope = (path) => new URL(path, scope).href
-const shellFiles = ["index.html","manifest.webmanifest","mark.svg","salon-interior.jpg","PretendardVariable.woff2","reference-2026-12-02.csv","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","assets/Products-BxclBxUH.js","assets/Products-uunfIQ8v.css","assets/index-Bb6L2Kiq.js","assets/index-C6xHUsg2.js","assets/index-FmrDk3Ih.css"].map(inScope)
+const shellFiles = ["index.html","manifest.webmanifest","mark.svg","salon-interior.jpg","PretendardVariable.woff2","reference-2026-12-02.csv","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","assets/DesignerDecision-7Ufulz6m.css","assets/DesignerDecision-QypwfcyH.js","assets/OwnerDecision-Cx1mtL4X.css","assets/OwnerDecision-MjIzVJRf.js","assets/Products-lG7KqW-3.js","assets/Products-uunfIQ8v.css","assets/index-C6xHUsg2.js","assets/index-CqsX4nX5.css","assets/index-Dpu3PAq9.js"].map(inScope)
 const shell = new Set(shellFiles)
 const ocr = new Set(["ocr-7/worker.min.js","ocr-7/eng.traineddata.gz","ocr-7/kor.traineddata.gz","ocr-7/tesseract-core-lstm.wasm.js","ocr-7/tesseract-core-simd-lstm.wasm.js","ocr-7/tesseract-core-relaxedsimd-lstm.wasm.js"].map(inScope))
 const index = inScope('index.html')
