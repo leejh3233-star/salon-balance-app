@@ -1,0 +1,13 @@
+살롱드 두 uses Tesseract.js 7.0.0 and its WebAssembly build of Tesseract
+for on-device recognition of a user-selected product label.
+
+Tesseract.js and tesseract.js-core: Apache License 2.0.
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+Build copies the distributed license and worker dependency notices into /ocr-7/.
+
+English and Korean 4.0.0_best_int trained models:
+https://github.com/naptha/tessdata
+https://github.com/tesseract-ocr/tessdata_best (Apache License 2.0)
+The MIT-licensed @tesseract.js-data/eng and @tesseract.js-data/kor npm wrappers
+are distributed by Balearica, with jeromewu as a contributor.
