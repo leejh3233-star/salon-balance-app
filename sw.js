@@ -1,9 +1,9 @@
 // The build injects an exact list of public files and a digest of their contents.
 const scope = self.registration.scope
 const prefix = 'salon-balance-shell:' + encodeURIComponent(scope) + ':'
-const activeCache = prefix + "c4b113e1c92f7cff32eaf7c5"
+const activeCache = prefix + "c4ef9f2d95f77be35b4adeb4"
 const inScope = (path) => new URL(path, scope).href
-const shellFiles = ["index.html","manifest.webmanifest","mark.svg","salon-interior.jpg","PretendardVariable.woff2","reference-2026-12-02.csv","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","assets/DesignerContractFields-4i8x9m45.js","assets/DesignerContractFields-7Ufulz6m.css","assets/DesignerDecision-CdzQTDv5.js","assets/ImportShopPlan-Dp0hKqiR.css","assets/ImportShopPlan-DwJ-_biq.js","assets/OwnerDecision-Cx1mtL4X.css","assets/OwnerDecision-XMWDUk2O.js","assets/Products-BQIEWT4i.js","assets/Products-uunfIQ8v.css","assets/index-C6xHUsg2.js","assets/index-CTVMRXAu.js","assets/index-CqsX4nX5.css"].map(inScope)
+const shellFiles = ["index.html","manifest.webmanifest","mark.svg","salon-interior.jpg","PretendardVariable.woff2","reference-2026-12-02.csv","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","assets/DesignerContractFields-7Ufulz6m.css","assets/DesignerContractFields-CEdVF3nM.js","assets/DesignerDecision-RSn1u9uk.js","assets/ImportShopPlan-sqyKf73a.js","assets/OwnerDecision-B-pWIeOc.js","assets/OwnerDecision-Cx1mtL4X.css","assets/Products-BXZY7d5Y.js","assets/Products-uunfIQ8v.css","assets/ShareShopPlan-90Sigr42.css","assets/ShareShopPlan-BYH7pbjT.js","assets/importShopPlan-Dp0hKqiR.css","assets/index-C6xHUsg2.js","assets/index-CCwaEa3K.js","assets/index-CqsX4nX5.css"].map(inScope)
 const shell = new Set(shellFiles)
 const ocr = new Set(["ocr-7/worker.min.js","ocr-7/eng.traineddata.gz","ocr-7/kor.traineddata.gz","ocr-7/tesseract-core-lstm.wasm.js","ocr-7/tesseract-core-simd-lstm.wasm.js","ocr-7/tesseract-core-relaxedsimd-lstm.wasm.js"].map(inScope))
 const index = inScope('index.html')
